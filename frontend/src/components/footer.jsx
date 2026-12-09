@@ -7,8 +7,8 @@ const Footer = () => {
         {/* Logo & About */}
         <div className="footer-about">
           <div className="footer-logo">
-            <img src="/logon.png" alt="AyurSutra Logo" className="footer-logo-img" />
-            <h3>AyurSutra</h3>
+            <img src="/logon.png" alt="AyurVerse Logo" className="footer-logo-img" />
+            <h3>AyurVerse</h3>
           </div>
           <p>
             Intelligent Therapy Recommendation and Scheduling Ayurvedic platform
@@ -31,25 +31,25 @@ const Footer = () => {
         {/* Contact Info */}
         <div className="footer-contact">
           <h4>Contact Us</h4>
-          <p><i className="fas fa-envelope"></i> info@ayursutra.com</p>
-          <p><i className="fas fa-phone"></i> +91 98765 43210</p>
-          <p><i className="fas fa-map-marker-alt"></i> Pune, Maharashtra, India</p>
+          <p><i className="fas fa-envelope"></i> ayursutra.care25@gmail.com</p>
+          <p><i className="fas fa-phone"></i> 9340267706</p>
+          <p><i className="fas fa-map-marker-alt"></i> Bhopal</p>
         </div>
 
         {/* Social Media */}
         <div className="footer-social">
           <h4>Follow Us</h4>
           <div className="social-icons">
-            <a href="#" aria-label="Facebook"><i className="fab fa-facebook-f"></i></a>
+            <a href="https://www.facebook.com/saksham.vyas.35" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i className="fab fa-facebook-f"></i></a>
             <a href="#" aria-label="Instagram"><i className="fab fa-instagram"></i></a>
             <a href="#" aria-label="Twitter"><i className="fab fa-twitter"></i></a>
-            <a href="#" aria-label="LinkedIn"><i className="fab fa-linkedin-in"></i></a>
+            <a href="https://www.linkedin.com/in/saksham-vyas-16s/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i className="fab fa-linkedin-in"></i></a>
           </div>
         </div>
       </div>
 
       <div className="footer-bottom">
-        <p>© 2025 AyurSutra. All rights reserved.</p>
+        <p>© 2025 AyurVerse. All rights reserved.</p>
       </div>
     </footer>
   );
