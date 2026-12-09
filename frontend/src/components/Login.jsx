@@ -80,13 +80,13 @@ const Login = ({ setUser }) => {
     <div className="login-page">
       <header className="page-header">
         <Link to="/" className="logo">
-          AyurSutra
+          AyurVerse
         </Link>
       </header>
 
       <div className="login-container">
         <div className="login-card">
-          <h1>AyurSutra</h1>
+          <h1>AyurVerse</h1>
 
           <div className="role-selector">
             <div
