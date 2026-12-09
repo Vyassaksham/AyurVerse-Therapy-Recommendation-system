@@ -349,7 +349,7 @@ The FastAPI `POST /predict` endpoint accepts a JSON object with the following fi
 
 ```json
 {
-  "age":  thirty,
+  "age": 30,
   "gender": "Female",
   "disease": "Stress",
   "lifestyle": "Moderate",
