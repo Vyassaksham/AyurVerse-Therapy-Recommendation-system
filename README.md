@@ -137,6 +137,7 @@ AyurVerse-Therapy-Recommendation-system/
 ├── style.css
 ├── Backend/
 │   ├── package.json
+│   ├── .env.example
 │   ├── server.js
 │   ├── testLogin.js
 │   ├── config/
@@ -175,6 +176,7 @@ AyurVerse-Therapy-Recommendation-system/
 │       └── notificationService.js
 ├── frontend/
 │   ├── package.json
+│   ├── .env.example
 │   ├── public/
 │   │   ├── index.html
 │   │   ├── manifest.json
@@ -220,7 +222,7 @@ cd Backend
 npm install
 ```
 
-Create `Backend/.env` and configure the values for your environment:
+Copy `Backend/.env.example` to `Backend/.env` and configure the values for your environment:
 
 ```env
 PORT=5000
@@ -306,7 +308,7 @@ cd frontend
 npm install
 ```
 
-Create `frontend/.env`:
+Copy `frontend/.env.example` to `frontend/.env`:
 
 ```env
 REACT_APP_API_URL=http://localhost:5000
