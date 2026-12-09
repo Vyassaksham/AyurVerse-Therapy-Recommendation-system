@@ -6,8 +6,8 @@ const Header = () => {
     <header className="main-header">
       <div className="container nav-container">
         <div className="logo">
-          <img src="/logon.png" alt="AyurSutra Logo" className="logo-img" />
-          AyurSutra
+          <img src="/logon.png" alt="AyurVerse Logo" className="logo-img" />
+          AyurVerse
         </div>
         <nav className="main-nav">
           <ul>
