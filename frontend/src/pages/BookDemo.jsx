@@ -68,7 +68,7 @@ const BookDemo = ({ setUser }) => {
     <div>
       <header className="main-header">
         <div className="header-container">
-          <div className="logo">AyurSutra</div>
+          <div className="logo">AyurVerse</div>
           <nav className="main-nav">
             <ul>
               <li>
@@ -86,7 +86,7 @@ const BookDemo = ({ setUser }) => {
         <div className="demo-card">
           <div className="form-section">
             <h1>
-              Experience AyurSutra -<br />
+              Experience AyurVerse -<br />
               Register Yourself
             </h1>
 
